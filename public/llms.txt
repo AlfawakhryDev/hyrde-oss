@@ -1,0 +1,24 @@
+# Hyrde
+
+> Hyrde gives US real estate and construction software companies forward deployed engineers on demand. Hyrde interviews a software company's customers, quantifies what their problems cost, and ships the fixes with engineers who know the integrations those customers run on.
+
+## How it works
+
+1. Discover: Hyrde interviews a software company's customers.
+2. Quantify: each pain point gets hours lost per week, accounts affected, workaround tools paid for, and revenue at risk.
+3. Spec: each pain point becomes a build-ready ticket, exportable to Linear or Jira.
+4. Build: the ticket is split into fixed-price milestones. One engineer who has shipped the relevant integrations (QuickBooks, Procore, AppFolio, Yardi, receipt OCR) builds each milestone, and a Hyrde delivery lead reviews every milestone before the client sees it.
+5. Measure: Hyrde re-interviews the same customers and records hours saved and retention impact.
+
+## Pricing
+
+- Discovery sprint: a one-off fee.
+- Continuous discovery: a monthly subscription.
+- Build: a fixed price per milestone, approved by the client before work starts.
+
+Current prices are on https://hyrde.net/#pricing.
+
+## Links
+
+- Home: https://hyrde.net
+- Engineers: https://hyrde.net/engineers/apply
